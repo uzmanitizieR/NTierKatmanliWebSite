@@ -1,0 +1,15 @@
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\bin\Debug\net8.0\NTierKatmanlar.Business.deps.json
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\bin\Debug\net8.0\NTierKatmanlar.Business.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\bin\Debug\net8.0\NTierKatmanlar.Business.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\bin\Debug\net8.0\NTierKatmanlar.Entities.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\bin\Debug\net8.0\NTierKatmanlar.Entities.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKatmanlar.Business.csproj.AssemblyReference.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKatmanlar.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKatmanlar.Business.AssemblyInfoInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKatmanlar.Business.AssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKatmanlar.Business.csproj.CoreCompileInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKat.F850401D.Up2Date
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKatmanlar.Business.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\refint\NTierKatmanlar.Business.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\NTierKatmanlar.Business.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Business\obj\Debug\net8.0\ref\NTierKatmanlar.Business.dll

@@ -1,0 +1,12 @@
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\NTierKatmanlar.Entities.csproj.AssemblyReference.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\NTierKatmanlar.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\NTierKatmanlar.Entities.AssemblyInfoInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\NTierKatmanlar.Entities.AssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\NTierKatmanlar.Entities.csproj.CoreCompileInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\bin\Debug\net8.0\NTierKatmanlar.Entities.deps.json
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\bin\Debug\net8.0\NTierKatmanlar.Entities.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\bin\Debug\net8.0\NTierKatmanlar.Entities.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\NTierKatmanlar.Entities.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\refint\NTierKatmanlar.Entities.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\NTierKatmanlar.Entities.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Entities\obj\Debug\net8.0\ref\NTierKatmanlar.Entities.dll

@@ -1,0 +1,17 @@
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\bin\Debug\net8.0\NTierKatmanlar.DataAccess.deps.json
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\bin\Debug\net8.0\NTierKatmanlar.DataAccess.runtimeconfig.json
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\bin\Debug\net8.0\NTierKatmanlar.DataAccess.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\bin\Debug\net8.0\NTierKatmanlar.DataAccess.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\bin\Debug\net8.0\NTierKatmanlar.Entities.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\bin\Debug\net8.0\NTierKatmanlar.Entities.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.csproj.AssemblyReference.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.AssemblyInfoInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.AssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKat.9AF3A3BB.Up2Date
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\refint\NTierKatmanlar.DataAccess.dll
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.pdb
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\NTierKatmanlar.DataAccess.genruntimeconfig.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.DataAccess\obj\Debug\net8.0\ref\NTierKatmanlar.DataAccess.dll

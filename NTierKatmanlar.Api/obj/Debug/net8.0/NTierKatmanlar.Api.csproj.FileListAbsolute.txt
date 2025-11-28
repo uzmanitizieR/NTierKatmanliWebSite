@@ -1,0 +1,7 @@
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Api\obj\Debug\net8.0\NTierKatmanlar.Api.csproj.AssemblyReference.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Api\obj\Debug\net8.0\NTierKatmanlar.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Api\obj\Debug\net8.0\NTierKatmanlar.Api.AssemblyInfoInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Api\obj\Debug\net8.0\NTierKatmanlar.Api.AssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Api\obj\Debug\net8.0\NTierKatmanlar.Api.csproj.CoreCompileInputs.cache
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Api\obj\Debug\net8.0\NTierKatmanlar.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\rapid\source\repos\NTierKatmanlar\NTierKatmanlar.Api\obj\Debug\net8.0\NTierKatmanlar.Api.MvcApplicationPartsAssemblyInfo.cache
